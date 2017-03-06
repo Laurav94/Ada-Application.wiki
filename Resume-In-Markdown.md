@@ -9,8 +9,17 @@
 
 
 vils.in.town@gmail.com 
+lauravillegas.villegas@gmail.com
 
 ###EXPERIENCE 
+
+####SEIU 775,   Seattle, WA,   U.S.A.
+**Bilingual Customer   Service  Representative**
+_October   2016   -   Present_
+
+Assistance with training, health insurance and contact bargain request to Home Caregivers of the state of Washington. 
+
+
 
 ####Qlink   Wireless,   Dania   Beach,   Fl,   U.S.A.
 **Customer   Service  Representative**
